@@ -15,7 +15,7 @@
         "Version": 3
     },
         "PolicySource": {
-        "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/classes/{id}/policy.json",
+        "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/policy.json",
         "Version": 3
     }
 }
