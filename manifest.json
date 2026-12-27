@@ -13,5 +13,9 @@
         "SubjectsSource": {
         "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/subjects.json",
         "Version": 1
+    },
+        "PolicySource": {
+        "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/classes/{id}/policy.json",
+        "Version": 1
     }
 }
