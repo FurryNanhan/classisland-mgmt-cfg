@@ -1,0 +1,6 @@
+{
+    "ManagementServerKind": 0,
+    "ManagementServer": "",
+    "ManifestUrlTemplate": "https://gh-proxy.com/https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/manifest.json", 
+    "ClassIdentity": ""
+}
