@@ -1,5 +1,9 @@
 {
     "ServerKind": 0,
     "CoreVersion": "2.0.0.0",
-    "OrganizationName": "ChengNan"
+    "OrganizationName": "ChengNan",
+        "SubjectsSource": {
+        "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/subjects.json",
+        "Version": 1
+    }
 }
