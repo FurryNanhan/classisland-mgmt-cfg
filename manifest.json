@@ -3,7 +3,7 @@
     "CoreVersion": "2.0.0.0",
     "OrganizationName": "ChengNan",
         "ClassPlanSource": {
-        "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/classplans.json",
+        "Value": "https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/classes/{id}/classplans.json",
         "Version": 1
     },
     "TimeLayoutSource": {
