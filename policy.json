@@ -1,1 +1,4 @@
-{}
+{
+    "AllowExitManagement": false,
+    "DisableProfileSubjectsEditing": true
+}
