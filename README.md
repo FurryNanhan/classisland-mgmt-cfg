@@ -1,3 +1,7 @@
+> 警告: 该课表仅适用于统一 "平南县城南高级中学" 高一年级的ClassIsland课表,非本年级/学校这份课表可能将不适用，本仓库下 "apply-time-offset.ps1" 与 "time-offset.json" 用于配置时间偏移,若感兴趣可以下载下来使用
+
+---
+
 # ClassIsland 静态集控配置
 
 本仓库为 ClassIsland 的静态集控配置（`ServerKind: 0`），通过 GitHub 托管课表、时间表、科目与策略，各班级端按 `ClassIdentity` 拉取对应数据。网络受限时通过公益镜像前缀访问。
