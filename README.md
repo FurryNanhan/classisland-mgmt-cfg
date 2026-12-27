@@ -1,4 +1,3 @@
-# classisland-mgmt-cfg
 # ClassIsland 静态集控配置
 
 本仓库为 ClassIsland 的静态集控配置（`ServerKind: 0`），通过 GitHub 托管课表、时间表、科目与策略，各班级端按 `ClassIdentity` 拉取对应数据。网络受限时通过公益镜像前缀访问。
