@@ -4,7 +4,7 @@
     "OrganizationName": "ChengNan",
         "ClassPlanSource": {
         "Value": "https://gh-proxy.com/https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/classes/{id}/classplans.json",
-        "Version": 3
+        "Version": 5
     },
     "TimeLayoutSource": {
         "Value": "https://gh-proxy.com/https://raw.githubusercontent.com/FurryNanhan/classisland-mgmt-cfg/master/timelayouts.json",
